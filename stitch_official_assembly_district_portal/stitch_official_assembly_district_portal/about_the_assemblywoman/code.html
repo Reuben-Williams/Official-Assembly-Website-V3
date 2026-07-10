@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Public+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "on-background": "#191c1d",
+                        "on-primary-fixed": "#001b3d",
+                        "on-primary-fixed-variant": "#284775",
+                        "primary": "#001430",
+                        "secondary-fixed-dim": "#eec145",
+                        "secondary-fixed": "#ffdf95",
+                        "primary-container": "#002855",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#43474f",
+                        "on-secondary-container": "#735800",
+                        "background": "#f8f9fa",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "primary-fixed-dim": "#aac7fd",
+                        "surface-container": "#edeeef",
+                        "surface-tint": "#415f8f",
+                        "tertiary-container": "#59000d",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed": "#410007",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#fecf51",
+                        "surface-dim": "#d9dadb",
+                        "tertiary-fixed-dim": "#ffb3b1",
+                        "inverse-primary": "#aac7fd",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#765a00",
+                        "surface-bright": "#f8f9fa",
+                        "surface-container-highest": "#e1e3e4",
+                        "outline-variant": "#c4c6d0",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#d6e3ff",
+                        "on-primary-container": "#7490c3",
+                        "surface-container-high": "#e7e8e9",
+                        "outline": "#747780",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-tertiary-fixed-variant": "#92001c",
+                        "surface-container-low": "#f3f4f5",
+                        "surface": "#f8f9fa",
+                        "on-secondary-fixed": "#251a00",
+                        "on-secondary-fixed-variant": "#594400",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#2e3132",
+                        "on-surface": "#191c1d",
+                        "on-tertiary-container": "#ff4f59",
+                        "surface-variant": "#e1e3e4",
+                        "tertiary": "#320004"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "container-max": "1200px",
+                        "md": "24px",
+                        "base": "8px",
+                        "lg": "48px",
+                        "gutter": "24px",
+                        "xs": "4px",
+                        "xl": "80px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Public Sans"],
+                        "button": ["Public Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-md": ["Public Sans"],
+                        "body-sm": ["Public Sans"],
+                        "body-lg": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "button": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    }catch(_e){}</script><meta charset="utf-8"/></head><body class="bg-background text-on-background font-body-md antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed pb-20 md:pb-0">
+<!-- Desktop Navigation -->
+<header class="hidden md:flex w-full sticky top-0 bg-background shadow-sm z-50">
+<div class="flex justify-between items-center h-16 px-gutter max-w-container-max mx-auto w-full">
+<div class="flex items-center gap-md">
+<span class="font-headline-sm text-headline-sm text-primary uppercase tracking-wider">Assemblywoman Office</span>
+</div>
+<nav class="flex items-center gap-md">
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-secondary transition-colors cursor-pointer" href="#">Home</a>
+<a class="font-label-bold text-label-bold text-primary border-b-2 border-secondary-fixed hover:text-secondary transition-colors cursor-pointer" href="#">About</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-secondary transition-colors cursor-pointer" href="#">News</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-secondary transition-colors cursor-pointer" href="#">Resources</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-secondary transition-colors cursor-pointer" href="#">Contact</a>
+</nav>
+<div class="flex items-center">
+<button class="text-primary hover:text-secondary transition-colors duration-200 active:scale-95">
+<span class="material-symbols-outlined" data-icon="search" data-weight="regular">search</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Top-->
+<header class="md:hidden w-full sticky top-0 bg-background shadow-sm z-50">
+<div class="flex justify-between items-center h-16 px-4">
+<span class="font-headline-sm text-headline-sm-mobile text-primary uppercase tracking-wider truncate px-2">Assemblywoman Office</span>
+<button class="text-primary cursor-pointer transition-transform duration-200 active:scale-95">
+<span class="material-symbols-outlined" data-icon="search" data-weight="regular">search</span>
+</button>
+</div>
+</header>
+<!-- Mobile Navigation Drawer (Hidden by default) -->
+<main class="w-full">
+<!-- Hero Section -->
+<section class="relative bg-surface-container-low pt-lg pb-xl border-b border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-4 md:px-gutter">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-lg items-center">
+<div class="md:col-span-7 lg:col-span-6 flex flex-col gap-md">
+<span class="font-label-bold text-label-bold text-primary uppercase tracking-widest flex items-center gap-2">
+<span class="w-8 h-px bg-secondary-fixed"></span> About the Assemblywoman
+                        </span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary">
+                            Dedicated to Public Service and Community Advocacy.
+                        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                            Serving the district with a commitment to transparency, equity, and sustainable progress. Learn about her journey, legislative priorities, and vision for our community's future.
+                        </p>
+</div>
+<div class="md:col-span-5 lg:col-span-5 lg:col-start-8">
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden shadow-[0px_4px_12px_rgba(0,40,85,0.05)] bg-surface-variant">
+<img class="w-full h-full object-cover" data-alt="A professional portrait of a distinguished female political figure standing in a well-lit, modern government building lobby. She is wearing a tailored navy blazer and looking confidently forward. The background is slightly blurred with light mode aesthetics, featuring natural daylight and subtle architectural details in light neutral tones. The mood is authoritative yet approachable and trustworthy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYq01Za8qaE_gfPzLlT0Cq4NT1fIyChrHuP5c7BFu8SZCV-Ip4DIgRYIZyU3_vu_TaWSMObBPSmUOne-vNFjgHWihTGSsPwYy_smXZ-odN7jUnWnZUDmBhJyEyb_-Gz5Zaotl6iKWbcx9X7pxUxse82qBhs2a93AaGueaSZOQJgXTFCSPtbBfd-OidzzogHDTrWg4DqraqPBQwQmSkVgC-TmMC6Cm_gMOHJxkzxy32NYl4isfVWOs"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content Layout -->
+<section class="py-xl">
+<div class="max-w-container-max mx-auto px-4 md:px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<!-- Biography Narrative (Left/Main Col) -->
+<div class="lg:col-span-8 flex flex-col gap-lg">
+<article class="prose prose-slate max-w-none">
+<h2 class="font-headline-md text-headline-md text-primary mb-md">A Lifetime of Service</h2>
+<p class="font-body-md text-body-md text-on-background mb-4 leading-relaxed">
+                                Born and raised in the heart of the district, the Assemblywoman has dedicated her entire professional life to improving the lives of her neighbors. Her career began as a community organizer, advocating for affordable housing and tenant rights in underserved neighborhoods. 
+                            </p>
+<p class="font-body-md text-body-md text-on-background mb-4 leading-relaxed">
+                                Before her election to the State Assembly, she served two terms on the City Council, where she spearheaded initiatives to revitalize local parks, increase funding for early childhood education, and implement comprehensive environmental protections. Her legislative approach is deeply rooted in grassroots engagement, ensuring that the voices of everyday citizens shape policy decisions.
+                            </p>
+<div class="my-md p-md border-l-4 border-secondary bg-secondary-container/10 rounded-r-lg">
+<p class="font-headline-sm text-headline-sm text-primary italic">
+                                    "Effective governance isn't just about passing laws; it's about building a framework where every member of our community has the opportunity to thrive."
+                                </p>
+</div>
+<p class="font-body-md text-body-md text-on-background leading-relaxed">
+                                In the State Assembly, she has emerged as a leading voice on equitable economic development and climate resilience. She believes in pragmatic, forward-thinking solutions that bridge divides and deliver tangible results for working families.
+                            </p>
+</article>
+<!-- Legislative Accomplishments -->
+<div class="mt-lg">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-md flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="gavel" style="font-variation-settings: 'FILL' 1;">gavel</span>
+                                Key Legislative Accomplishments
+                            </h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-md rounded-xl border border-outline-variant/50 shadow-[0px_4px_12px_rgba(0,40,85,0.05)] hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+<div class="inline-flex items-center justify-center px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label-bold text-xs mb-3">
+                                        Housing
+                                    </div>
+<h4 class="font-label-bold text-label-bold text-primary mb-2">AB-102: The Affordable Living Act</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                                        Secured historic funding to build middle-income housing and protect vulnerable renters from unjust evictions.
+                                    </p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-md rounded-xl border border-outline-variant/50 shadow-[0px_4px_12px_rgba(0,40,85,0.05)] hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+<div class="inline-flex items-center justify-center px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label-bold text-xs mb-3">
+                                        Environment
+                                    </div>
+<h4 class="font-label-bold text-label-bold text-primary mb-2">AB-405: Clean Water Initiative</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                                        Implemented stringent testing standards for municipal water supplies and funded crucial infrastructure upgrades.
+                                    </p>
+</div>
+</div>
+</div>
+<!-- Awards and Recognition -->
+<div class="mt-lg">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-md flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="military_tech" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+                                Awards &amp; Recognition
+                            </h3>
+<div class="flex flex-col gap-4">
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/50 shadow-[0px_4px_12px_rgba(0,40,85,0.05)]">
+<h4 class="font-label-bold text-label-bold text-primary mb-1">Legislator of the Year (2023)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Awarded by the State Environmental Defense Council for outstanding efforts in clean water legislation.</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/50 shadow-[0px_4px_12px_rgba(0,40,85,0.05)]">
+<h4 class="font-label-bold text-label-bold text-primary mb-1">Community Champion Award (2021)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Recognized by the Coalition for Affordable Housing for dedicated service to low-income residents and community development.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Sidebar (Right Col) -->
+<aside class="lg:col-span-4 flex flex-col gap-md">
+<!-- Fast Facts Bento Box -->
+<div class="bg-surface-container-low rounded-xl p-md border border-outline-variant/30">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-md border-b border-outline-variant/30 pb-2">Background &amp; Fast Facts</h3>
+<div class="flex flex-col gap-4">
+<div class="flex items-start gap-3">
+<div class="p-2 bg-secondary-container rounded-lg text-on-secondary-container mt-1">
+<span class="material-symbols-outlined" data-icon="school" style="font-variation-settings: 'FILL' 1;">school</span>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold text-primary">Education</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">J.D., State University Law Center<br/>B.A., Public Policy, State University</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="p-2 bg-secondary-container rounded-lg text-on-secondary-container mt-1">
+<span class="material-symbols-outlined" data-icon="work" style="font-variation-settings: 'FILL' 1;">work</span>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold text-primary">Career Highlights</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">City Councilmember (2014-2022)<br/>Director, Coalition for Affordable Housing</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="p-2 bg-secondary-container rounded-lg text-on-secondary-container mt-1">
+<span class="material-symbols-outlined" data-icon="home_work" style="font-variation-settings: 'FILL' 1;">home_work</span>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold text-primary">District Focus</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Economic Development, Education Equity, Housing Affordability</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Committee Assignments -->
+<div class="bg-primary text-on-primary rounded-xl p-md shadow-[0px_4px_12px_rgba(0,40,85,0.1)]">
+<h3 class="font-headline-sm text-headline-sm mb-md flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="group" style="font-variation-settings: 'FILL' 1;">group</span>
+                                Committees
+                            </h3>
+<ul class="flex flex-col gap-3 font-body-sm text-body-sm">
+<li class="flex items-center gap-2 pb-2 border-b border-on-primary-container/30">
+<span class="material-symbols-outlined text-secondary-fixed text-sm" data-icon="check_circle">check_circle</span>
+                                    Chair, Committee on Housing
+                                </li>
+<li class="flex items-center gap-2 pb-2 border-b border-on-primary-container/30">
+<span class="material-symbols-outlined text-secondary-fixed text-sm" data-icon="check_circle">check_circle</span>
+                                    Member, Committee on Education
+                                </li>
+<li class="flex items-center gap-2 pb-2 border-b border-on-primary-container/30">
+<span class="material-symbols-outlined text-secondary-fixed text-sm" data-icon="check_circle">check_circle</span>
+                                    Member, Environmental Conservation
+                                </li>
+<li class="flex items-center gap-2 pb-2 border-b border-on-primary-container/30">
+<span class="material-symbols-outlined text-secondary-fixed text-sm" data-icon="check_circle">check_circle</span>
+                                    Member, Ways and Means
+                                </li>
+</ul>
+</div>
+</aside>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-surface-container-high py-xl">
+<div class="max-w-container-max mx-auto px-4 md:px-gutter text-center flex flex-col items-center">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">We are here to serve you.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-8">
+                    Whether you need assistance with a state agency, want to share your perspective on pending legislation, or simply wish to invite the Assemblywoman to a community event.
+                </p>
+<button class="font-button text-button bg-primary text-on-primary px-8 py-3 rounded-lg shadow-sm hover:shadow-md hover:-translate-y-0.5 hover:bg-primary-container transition-all duration-300 flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="chat" style="font-variation-settings: 'FILL' 1;">chat</span>
+                    Connect with the Office
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary w-full mt-lg grid grid-cols-1 md:grid-cols-4 gap-md px-4 md:px-gutter py-lg max-w-container-max mx-auto border-t border-outline-variant">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-4">
+<span class="font-headline-sm text-headline-sm text-on-primary">Assemblywoman Office</span>
+<p class="font-body-sm text-body-sm text-on-primary/80">
+                © 2024 State Assembly. All Rights Reserved.
+            </p>
+</div>
+<div class="col-span-1 md:col-span-3 flex flex-wrap gap-x-8 gap-y-4 font-body-sm text-body-sm md:justify-end">
+<a class="text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">Contact</a>
+<a class="text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">Office Hours</a>
+<a class="text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">Facebook</a>
+<a class="text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">Instagram</a>
+<a class="text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">X</a>
+<a class="text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">Newsletter</a>
+<a class="text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">ADA Policy</a>
+<a class="text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">Privacy Policy</a>
+</div>
+</footer>
+<!-- Bottom Navigation Bar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-2 bg-surface-container dark:bg-surface-container-highest shadow-[0_-4px_12px_rgba(0,40,85,0.05)] md:hidden rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-transform active:scale-95 px-2 py-1" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-label-bold text-label-bold">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-transform active:scale-95 px-2 py-1" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="gavel">gavel</span>
+<span class="font-label-bold text-label-bold">Legislation</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-transform active:scale-95 px-2 py-1" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="newspaper">newspaper</span>
+<span class="font-label-bold text-label-bold">News</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-transform active:scale-95 px-2 py-1" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="mail">mail</span>
+<span class="font-label-bold text-label-bold">Contact</span>
+</a>
+</nav>
+<script>
+        // Simple drawer logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const closeBtn = document.getElementById('close-drawer-btn');
+            const drawer = document.getElementById('mobile-drawer');
+            const overlay = document.getElementById('drawer-overlay');
+
+            function openDrawer() {
+                if(!drawer || !overlay) return;
+                drawer.classList.remove('-translate-x-full');
+                overlay.classList.remove('hidden');
+                setTimeout(() => overlay.classList.remove('opacity-0'), 10);
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeDrawer() {
+                if(!drawer || !overlay) return;
+                drawer.classList.add('-translate-x-full');
+                overlay.classList.add('opacity-0');
+                setTimeout(() => overlay.classList.add('hidden'), 300);
+                document.body.style.overflow = '';
+            }
+
+            if(menuBtn) menuBtn.addEventListener('click', openDrawer);
+            if(closeBtn) closeBtn.addEventListener('click', closeDrawer);
+            if(overlay) overlay.addEventListener('click', closeDrawer);
+        });
+    </script>
+</body></html>

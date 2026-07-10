@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact &amp; Community Survey - Assemblywoman Office</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Public+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "on-background": "#191c1d",
+                        "on-primary-fixed": "#001b3d",
+                        "on-primary-fixed-variant": "#284775",
+                        "primary": "#001430",
+                        "secondary-fixed-dim": "#eec145",
+                        "secondary-fixed": "#ffdf95",
+                        "primary-container": "#002855",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#43474f",
+                        "on-secondary-container": "#735800",
+                        "background": "#f8f9fa",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "primary-fixed-dim": "#aac7fd",
+                        "surface-container": "#edeeef",
+                        "surface-tint": "#415f8f",
+                        "tertiary-container": "#59000d",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed": "#410007",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#fecf51",
+                        "surface-dim": "#d9dadb",
+                        "tertiary-fixed-dim": "#ffb3b1",
+                        "inverse-primary": "#aac7fd",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#765a00",
+                        "surface-bright": "#f8f9fa",
+                        "surface-container-highest": "#e1e3e4",
+                        "outline-variant": "#c4c6d0",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#d6e3ff",
+                        "on-primary-container": "#7490c3",
+                        "surface-container-high": "#e7e8e9",
+                        "outline": "#747780",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-tertiary-fixed-variant": "#92001c",
+                        "surface-container-low": "#f3f4f5",
+                        "surface": "#f8f9fa",
+                        "on-secondary-fixed": "#251a00",
+                        "on-secondary-fixed-variant": "#594400",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#2e3132",
+                        "on-surface": "#191c1d",
+                        "on-tertiary-container": "#ff4f59",
+                        "surface-variant": "#e1e3e4",
+                        "tertiary": "#320004"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "container-max": "1200px",
+                        "md": "24px",
+                        "base": "8px",
+                        "lg": "48px",
+                        "gutter": "24px",
+                        "xs": "4px",
+                        "xl": "80px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Public Sans"],
+                        "button": ["Public Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-md": ["Public Sans"],
+                        "body-sm": ["Public Sans"],
+                        "body-lg": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "button": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; background-color: #f8f9fa; color: #191c1d; }
+        h1, h2, h3, h4, h5, h6, .font-display-lg, .font-headline-md, .font-headline-sm { font-family: 'Playfair Display', serif; }
+        .level-1-shadow { box-shadow: 0px 4px 12px rgba(0, 40, 85, 0.05); }
+        .level-2-shadow { box-shadow: 0px 8px 24px rgba(0, 40, 85, 0.1); transform: translateY(-2px); transition: all 0.2s ease; }
+        .input-ring:focus { outline: none; border-color: #B38B06; box-shadow: 0 0 0 2px #B38B06; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased flex flex-col min-h-screen pb-20 md:pb-0">
+<!-- TopAppBar -->
+<header class="w-full sticky top-0 bg-background dark:bg-on-background shadow-sm z-40">
+<div class="flex justify-between items-center h-16 px-4 md:px-gutter max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<button aria-label="Menu" class="text-primary dark:text-primary-fixed-dim hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors cursor-pointer transition-transform duration-200 active:scale-95 md:hidden">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="font-headline-sm text-headline-sm-mobile md:text-headline-sm text-primary dark:text-primary-fixed-dim uppercase tracking-wider">
+                    Assemblywoman Office
+                </div>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="font-button text-button text-on-surface-variant hover:text-secondary transition-colors" href="#">Home</a>
+<a class="font-button text-button text-on-surface-variant hover:text-secondary transition-colors" href="#">About</a>
+<a class="font-button text-button text-on-surface-variant hover:text-secondary transition-colors" href="#">News</a>
+<a class="font-button text-button text-on-surface-variant hover:text-secondary transition-colors" href="#">Resources</a>
+<a class="font-button text-button text-primary border-b-2 border-secondary-fixed pb-1" href="#">Contact</a>
+</nav>
+<button aria-label="Search" class="text-primary dark:text-primary-fixed-dim hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors cursor-pointer transition-transform duration-200 active:scale-95">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-4 md:px-gutter py-lg">
+<!-- Header Section -->
+<section class="mb-lg text-center md:text-left">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-sm">Contact &amp; Community Survey</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">We are here to serve you. Whether you need assistance with a state agency, want to share your thoughts on legislation, or participate in our community survey, your voice matters.</p>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md">
+<!-- Left Column: Contact Form & Survey -->
+<div class="md:col-span-8 flex flex-col gap-md">
+<!-- Contact Form Card -->
+<div class="bg-surface-container-lowest rounded-xl level-1-shadow p-md md:p-lg hover:level-2-shadow border border-outline-variant">
+<h2 class="font-headline-md text-headline-md text-primary mb-md border-b border-outline-variant pb-sm">Send a Message</h2>
+<form class="flex flex-col gap-sm">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-sm">
+<div class="flex flex-col gap-xs">
+<label class="font-label-bold text-label-bold text-on-surface" for="firstName">First Name</label>
+<input class="rounded border-outline-variant text-body-md p-sm input-ring" id="firstName" name="firstName" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-bold text-label-bold text-on-surface" for="lastName">Last Name</label>
+<input class="rounded border-outline-variant text-body-md p-sm input-ring" id="lastName" name="lastName" required="" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-bold text-label-bold text-on-surface" for="email">Email Address</label>
+<input class="rounded border-outline-variant text-body-md p-sm input-ring" id="email" name="email" required="" type="email"/>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-bold text-label-bold text-on-surface" for="topic">Topic</label>
+<select class="rounded border-outline-variant text-body-md p-sm input-ring" id="topic" name="topic">
+<option value="general">General Inquiry</option>
+<option value="legislation">Legislation Feedback</option>
+<option value="assistance">Constituent Assistance</option>
+<option value="scheduling">Scheduling Request</option>
+</select>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-bold text-label-bold text-on-surface" for="message">Message</label>
+<textarea class="rounded border-outline-variant text-body-md p-sm input-ring" id="message" name="message" required="" rows="4"></textarea>
+</div>
+<!-- CAPTCHA Placeholder -->
+<div class="bg-surface-variant p-sm rounded flex items-center justify-center border border-outline border-dashed text-on-surface-variant font-body-sm my-sm">
+<span class="material-symbols-outlined mr-2">verified_user</span> Security CAPTCHA Placeholder
+                        </div>
+<button class="bg-primary text-on-primary font-button text-button py-sm px-md rounded-full self-start hover:bg-primary-container transition-colors shadow-sm" type="submit">Submit Message</button>
+</form>
+</div>
+<!-- Community Survey Card -->
+<div class="bg-surface-container-lowest rounded-xl level-1-shadow p-md md:p-lg hover:level-2-shadow border border-outline-variant mt-sm">
+<h2 class="font-headline-md text-headline-md text-primary mb-md border-b border-outline-variant pb-sm">Community Priorities Survey</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Help us understand the issues most important to your neighborhood. Your feedback directly shapes our legislative agenda.</p>
+<form class="flex flex-col gap-md">
+<div class="flex flex-col gap-xs">
+<label class="font-label-bold text-label-bold text-on-surface" for="neighborhood">Neighborhood / Zip Code</label>
+<input class="rounded border-outline-variant text-body-md p-sm input-ring" id="neighborhood" name="neighborhood" placeholder="e.g. Downtown or 12345" type="text"/>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-label-bold text-label-bold text-on-surface">Biggest Concerns (Select all that apply)</span>
+<div class="flex flex-col gap-xs ml-sm">
+<label class="flex items-center gap-xs font-body-md cursor-pointer hover:text-primary"><input class="text-primary rounded input-ring" name="concerns" type="checkbox" value="safety"/> Public Safety</label>
+<label class="flex items-center gap-xs font-body-md cursor-pointer hover:text-primary"><input class="text-primary rounded input-ring" name="concerns" type="checkbox" value="roads"/> Roads &amp; Infrastructure</label>
+<label class="flex items-center gap-xs font-body-md cursor-pointer hover:text-primary"><input class="text-primary rounded input-ring" name="concerns" type="checkbox" value="schools"/> Schools &amp; Education</label>
+<label class="flex items-center gap-xs font-body-md cursor-pointer hover:text-primary"><input class="text-primary rounded input-ring" name="concerns" type="checkbox" value="housing"/> Housing Affordability</label>
+<label class="flex items-center gap-xs font-body-md cursor-pointer hover:text-primary"><input class="text-primary rounded input-ring" name="concerns" type="checkbox" value="transportation"/> Transportation</label>
+</div>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-label-bold text-label-bold text-on-surface">Rate satisfaction in your community (1 = Poor, 5 = Excellent)</span>
+<div class="flex flex-col gap-sm ml-sm">
+<div class="flex items-center justify-between gap-md">
+<span class="font-body-sm text-on-surface-variant w-24">Public Safety</span>
+<input class="w-full accent-primary" max="5" min="1" type="range"/>
+</div>
+<div class="flex items-center justify-between gap-md">
+<span class="font-body-sm text-on-surface-variant w-24">Roads</span>
+<input class="w-full accent-primary" max="5" min="1" type="range"/>
+</div>
+<div class="flex items-center justify-between gap-md">
+<span class="font-body-sm text-on-surface-variant w-24">Schools</span>
+<input class="w-full accent-primary" max="5" min="1" type="range"/>
+</div>
+<div class="flex items-center justify-between gap-md">
+<span class="font-body-sm text-on-surface-variant w-24">Housing</span>
+<input class="w-full accent-primary" max="5" min="1" type="range"/>
+</div>
+<div class="flex items-center justify-between gap-md">
+<span class="font-body-sm text-on-surface-variant w-24">Transportation</span>
+<input class="w-full accent-primary" max="5" min="1" type="range"/>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-bold text-label-bold text-on-surface" for="surveyComments">Additional Comments</label>
+<textarea class="rounded border-outline-variant text-body-md p-sm input-ring" id="surveyComments" placeholder="Any other issues you'd like to highlight?" rows="3"></textarea>
+</div>
+<button class="bg-secondary-container text-on-secondary-container font-button text-button py-sm px-md rounded-full self-start hover:bg-secondary-fixed transition-colors shadow-sm" type="button">Submit Survey</button>
+</form>
+</div>
+</div>
+<!-- Right Column: Office Info & Maps -->
+<div class="md:col-span-4 flex flex-col gap-md">
+<!-- District Office Card -->
+<div class="bg-surface-container-lowest rounded-xl level-1-shadow p-md hover:level-2-shadow border-t-4 border-primary">
+<div class="flex items-center gap-sm mb-sm text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<h3 class="font-headline-sm text-headline-sm">District Office</h3>
+</div>
+<div class="font-body-md text-on-surface mb-sm">
+<p>123 Main Street, Suite 400</p>
+<p>Hometown, State 12345</p>
+</div>
+<div class="flex flex-col gap-xs font-body-sm text-on-surface-variant mb-md">
+<p class="flex items-center gap-xs"><span class="material-symbols-outlined text-[18px]">phone</span> (555) 123-4567</p>
+<p class="flex items-center gap-xs"><span class="material-symbols-outlined text-[18px]">email</span> district@assembly.state.gov</p>
+<p class="flex items-center gap-xs"><span class="material-symbols-outlined text-[18px]">schedule</span> Mon-Fri: 9:00 AM - 5:00 PM</p>
+</div>
+<!-- Map Placeholder -->
+<div class="w-full h-48 bg-surface-variant rounded-lg flex items-center justify-center border border-outline-variant relative overflow-hidden group cursor-pointer" data-location="Hometown City Center Map" style="">
+<img class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="A stylized, clean, minimalist digital map interface showing a generic downtown city area. The map uses a light mode color palette with soft whites, pale grays, and subtle navy blue accents for major roads. A prominent, elegant gold map pin marker sits centrally. The style is modern corporate, highly professional, and suitable for a government contact page." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2CnlOv67QF-6Fyp9sWURabQlopFEGYNDQkDk6J8nESJmE70khXuSzUoSX--NDIkFuQap72VzcARd6a4IkoUmYSjFbJvbfc51SgGvGhRlfxv2cw_vbLRM094KZ8uiobkuhKm3-MM-wEE5g_yqjo6xg7EO9H-NmYPsXTOrkIs2gd2otV00aZMOKXyNdsnI26wOcpN4BB2BDXZVIVXG2l-r1hyvkAL0NfWibzaPefFEQpagPBGpUIwE"/>
+<div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors"></div>
+<span class="bg-surface-container-lowest text-primary font-button px-sm py-xs rounded shadow-sm z-10 flex items-center gap-xs"><span class="material-symbols-outlined text-[16px]">map</span> View on Map</span>
+</div>
+</div>
+<!-- Capitol Office Card -->
+<div class="bg-surface-container-lowest rounded-xl level-1-shadow p-md hover:level-2-shadow border-t-4 border-secondary-container">
+<div class="flex items-center gap-sm mb-sm text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+<h3 class="font-headline-sm text-headline-sm">Capitol Office</h3>
+</div>
+<div class="font-body-md text-on-surface mb-sm">
+<p>State Capitol Building</p>
+<p>Room 101</p>
+<p>Capital City, State 98765</p>
+</div>
+<div class="flex flex-col gap-xs font-body-sm text-on-surface-variant mb-md">
+<p class="flex items-center gap-xs"><span class="material-symbols-outlined text-[18px]">phone</span> (555) 987-6543</p>
+<p class="flex items-center gap-xs"><span class="material-symbols-outlined text-[18px]">email</span> capitol@assembly.state.gov</p>
+<p class="flex items-center gap-xs"><span class="material-symbols-outlined text-[18px]">schedule</span> Mon-Fri: 9:00 AM - 5:00 PM</p>
+</div>
+<!-- Map Placeholder -->
+<div class="w-full h-32 bg-surface-variant rounded-lg flex items-center justify-center border border-outline-variant relative overflow-hidden group cursor-pointer" data-location="State Capitol Building Map" style="">
+<img class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="A stylized, clean, minimalist digital map interface focused on a grand state capitol building area. The map utilizes a light mode aesthetic with soft whites, pale grays, and subtle gold accents denoting government zones. A prominent, elegant navy blue map pin marker is centrally located. The overall feel is authoritative yet approachable, fitting for a modern public service contact page." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPv_obKvs1tl-VLZqXn2Kjkjp8ynd7F5Cd5CH0kvWZSbBsKkBai8rC54QjZ2O18Mq7-0laMKcQTF7H4McD9s_wgM8T0t7uiWBRpp4RLkSVSAJWwfDuPjMe-S7gcpe1kxBV_2WlvvH2ZBD0IuzpEwU2wDQN940SWhyDm34zaObFcnwtm2DSfnMUY-WRh4z4eCqLPFj0ch-OfDTp79tY6E-kMuyeMb36ziQQMEfsJH1XoFyEs2qM6ag"/>
+<div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors"></div>
+<span class="bg-surface-container-lowest text-primary font-button px-sm py-xs rounded shadow-sm z-10 flex items-center gap-xs"><span class="material-symbols-outlined text-[16px]">map</span> View on Map</span>
+</div>
+</div>
+<!-- Connect Socials -->
+<div class="bg-surface-container-lowest rounded-xl level-1-shadow p-md border border-outline-variant">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-sm">Stay Connected</h3>
+<p class="font-body-sm text-on-surface-variant mb-md">Follow us for real-time updates and community news.</p>
+<div class="flex gap-sm">
+<a aria-label="Facebook" class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined">thumb_up</span>
+</a>
+<a aria-label="Twitter" class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined">chat</span>
+</a>
+<a aria-label="Newsletter" class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-lg bg-primary dark:bg-primary-container border-t border-outline-variant mb-20 md:mb-0">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-md px-4 md:px-gutter py-lg max-w-container-max mx-auto text-on-primary dark:text-on-primary-container">
+<div class="flex flex-col gap-sm">
+<span class="font-headline-sm text-headline-sm text-on-primary">Assemblywoman Office</span>
+<span class="font-body-sm text-body-sm text-on-primary/80">© 2024 State Assembly. All Rights Reserved.</span>
+</div>
+<div class="flex flex-col gap-xs font-body-sm text-body-sm">
+<a class="text-secondary-fixed font-bold cursor-pointer hover:underline transition-all" href="#">Contact</a>
+<a class="text-on-primary/80 hover:text-secondary-fixed cursor-pointer hover:underline transition-all" href="#">Office Hours</a>
+<a class="text-on-primary/80 hover:text-secondary-fixed cursor-pointer hover:underline transition-all" href="#">Newsletter</a>
+</div>
+<div class="flex flex-col gap-xs font-body-sm text-body-sm">
+<a class="text-on-primary/80 hover:text-secondary-fixed cursor-pointer hover:underline transition-all" href="#">Facebook</a>
+<a class="text-on-primary/80 hover:text-secondary-fixed cursor-pointer hover:underline transition-all" href="#">Instagram</a>
+<a class="text-on-primary/80 hover:text-secondary-fixed cursor-pointer hover:underline transition-all" href="#">X</a>
+</div>
+<div class="flex flex-col gap-xs font-body-sm text-body-sm">
+<a class="text-on-primary/80 hover:text-secondary-fixed cursor-pointer hover:underline transition-all" href="#">ADA Policy</a>
+<a class="text-on-primary/80 hover:text-secondary-fixed cursor-pointer hover:underline transition-all" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+<!-- Bottom Nav Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-2 bg-surface-container dark:bg-surface-container-highest shadow-[0_-4px_12px_rgba(0,40,85,0.05)] rounded-t-xl md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high w-16 py-1 rounded" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-bold text-[10px]">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high w-16 py-1 rounded" href="#">
+<span class="material-symbols-outlined mb-1">gavel</span>
+<span class="font-label-bold text-[10px]">Legislation</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high w-16 py-1 rounded" href="#">
+<span class="material-symbols-outlined mb-1">newspaper</span>
+<span class="font-label-bold text-[10px]">News</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full w-16 py-1 transition-transform active:scale-95" href="#">
+<span class="material-symbols-outlined mb-1">mail</span>
+<span class="font-label-bold text-[10px]">Contact</span>
+</a>
+</nav>
+</body></html>

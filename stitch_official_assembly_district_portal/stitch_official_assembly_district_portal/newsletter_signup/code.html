@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Newsletter Signup - Assemblywoman</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Public+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#92001c",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#43474f",
+                        "primary": "#001430",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "surface": "#f8f9fa",
+                        "inverse-surface": "#2e3132",
+                        "secondary-fixed": "#ffdf95",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#320004",
+                        "inverse-on-surface": "#f0f1f2",
+                        "error-container": "#ffdad6",
+                        "on-background": "#191c1d",
+                        "on-tertiary-container": "#ff4f59",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e7e8e9",
+                        "outline-variant": "#c4c6d0",
+                        "inverse-primary": "#aac7fd",
+                        "surface-dim": "#d9dadb",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary-container": "#59000d",
+                        "secondary-fixed-dim": "#eec145",
+                        "on-primary-container": "#7490c3",
+                        "background": "#f8f9fa",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#edeeef",
+                        "on-primary-fixed": "#001b3d",
+                        "on-secondary-fixed": "#251a00",
+                        "secondary-container": "#fecf51",
+                        "tertiary-fixed": "#ffdad8",
+                        "primary-fixed-dim": "#aac7fd",
+                        "tertiary-fixed-dim": "#ffb3b1",
+                        "on-secondary-container": "#735800",
+                        "on-surface": "#191c1d",
+                        "surface-tint": "#415f8f",
+                        "on-secondary-fixed-variant": "#594400",
+                        "primary-fixed": "#d6e3ff",
+                        "on-tertiary-fixed": "#410007",
+                        "surface-variant": "#e1e3e4",
+                        "on-primary-fixed-variant": "#284775",
+                        "surface-bright": "#f8f9fa",
+                        "error": "#ba1a1a",
+                        "secondary": "#765a00",
+                        "outline": "#747780",
+                        "primary-container": "#002855"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "gutter": "24px",
+                        "container-max": "1200px",
+                        "md": "24px",
+                        "lg": "48px",
+                        "base": "8px",
+                        "xl": "80px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-sm": ["Public Sans"],
+                        "button": ["Public Sans"],
+                        "body-lg": ["Public Sans"],
+                        "label-bold": ["Public Sans"],
+                        "body-md": ["Public Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "button": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex flex-col pt-16 pb-20 md:pb-0">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-surface-dim shadow-sm flex justify-between items-center px-gutter h-16 max-w-container-max mx-auto left-0 right-0">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="account_balance">account_balance</span>
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed tracking-tight">Assemblywoman</span>
+</div>
+<nav class="hidden md:flex gap-gutter items-center">
+<!-- Navigation intent suppressed for linear transactional page (Newsletter Signup) -->
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-secondary transition-colors duration-200 font-label-bold text-label-bold" href="#">Return to Home</a>
+</nav>
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex items-center justify-center p-4 md:p-gutter">
+<div class="w-full max-w-4xl bg-surface-container-lowest rounded-xl shadow-lg overflow-hidden flex flex-col md:flex-row">
+<!-- Information Panel (Left/Top) -->
+<div class="w-full md:w-5/12 bg-primary text-on-primary p-8 flex flex-col justify-between">
+<div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-6">Stay Informed</h1>
+<p class="font-body-lg text-body-lg mb-8 opacity-90">
+                        Join our community mailing list to receive the latest legislative updates, news about district events, and resources that matter to you. We believe in transparent, accessible government.
+                    </p>
+<ul class="space-y-4">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-container mt-1" data-icon="gavel">gavel</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm mb-1 text-on-primary">Legislative Updates</h3>
+<p class="font-body-sm text-body-sm opacity-80">Track the bills and policies affecting our district directly from the Assembly floor.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-container mt-1" data-icon="groups">groups</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm mb-1 text-on-primary">Community Events</h3>
+<p class="font-body-sm text-body-sm opacity-80">Get notified about town halls, neighborhood meetings, and volunteer opportunities.</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="mt-12 md:mt-0 opacity-75">
+<p class="font-body-sm text-body-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]" data-icon="lock">lock</span>
+                        Your privacy is important. We never share your information.
+                    </p>
+</div>
+</div>
+<!-- Signup Form Panel (Right/Bottom) -->
+<div class="w-full md:w-7/12 p-8 md:p-12 bg-surface">
+<div class="mb-8">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Subscribe to Newsletter</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Fill out the form below to join our mailing list.</p>
+</div>
+<form class="space-y-6">
+<!-- Name Fields -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-bold text-label-bold text-on-surface mb-2" for="firstName">First Name</label>
+<input class="w-full px-4 py-3 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-on-surface focus:ring-2 focus:ring-secondary-container focus:border-secondary-container transition-shadow" id="firstName" name="firstName" placeholder="Jane" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-bold text-label-bold text-on-surface mb-2" for="lastName">Last Name</label>
+<input class="w-full px-4 py-3 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-on-surface focus:ring-2 focus:ring-secondary-container focus:border-secondary-container transition-shadow" id="lastName" name="lastName" placeholder="Doe" required="" type="text"/>
+</div>
+</div>
+<!-- Email Field -->
+<div>
+<label class="block font-label-bold text-label-bold text-on-surface mb-2" for="email">Email Address</label>
+<input class="w-full px-4 py-3 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-on-surface focus:ring-2 focus:ring-secondary-container focus:border-secondary-container transition-shadow" id="email" name="email" placeholder="jane.doe@example.com" required="" type="email"/>
+</div>
+<!-- Zip Code Field -->
+<div>
+<label class="block font-label-bold text-label-bold text-on-surface mb-2" for="zipcode">Zip Code</label>
+<div class="relative">
+<input class="w-full px-4 py-3 pl-10 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-on-surface focus:ring-2 focus:ring-secondary-container focus:border-secondary-container transition-shadow" id="zipcode" name="zipcode" pattern="[0-9]{5}" placeholder="12345" required="" type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none" data-icon="location_on">location_on</span>
+</div>
+<p class="mt-2 font-body-sm text-body-sm text-on-surface-variant">Helps us send district-specific alerts.</p>
+</div>
+<!-- Submit Button -->
+<button class="w-full py-4 bg-primary text-on-primary rounded-lg font-button text-button hover:bg-primary-container focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-all shadow-sm hover:shadow-md flex justify-center items-center gap-2" type="submit">
+<span>Join the Community</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</form>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-lg bg-primary dark:bg-on-primary-fixed py-lg px-gutter flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto text-on-primary dark:text-primary-fixed">
+<div class="mb-4 md:mb-0">
+<span class="font-headline-sm text-headline-sm text-on-primary block text-center md:text-left">Assemblywoman</span>
+<p class="font-body-sm text-body-sm mt-2 opacity-80 text-center md:text-left">© 2024 Office of the Assemblywoman. All Rights Reserved.</p>
+</div>
+<nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 font-body-sm text-body-sm">
+<a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#">Accessibility</a>
+<a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#">Terms of Service</a>
+<a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#">District Map</a>
+</nav>
+</footer>
+<!-- BottomNavBar (Mobile) - Suppressed due to transactional nature of the page -->
+<!-- Navigation intentionally omitted for focused workflow -->
+</body></html>

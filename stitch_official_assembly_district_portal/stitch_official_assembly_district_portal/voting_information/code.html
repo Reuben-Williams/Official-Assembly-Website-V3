@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Voting Information | Assemblywoman</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Public+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#92001c",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#43474f",
+                        "primary": "#001430",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "surface": "#f8f9fa",
+                        "inverse-surface": "#2e3132",
+                        "secondary-fixed": "#ffdf95",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#320004",
+                        "inverse-on-surface": "#f0f1f2",
+                        "error-container": "#ffdad6",
+                        "on-background": "#191c1d",
+                        "on-tertiary-container": "#ff4f59",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e7e8e9",
+                        "outline-variant": "#c4c6d0",
+                        "inverse-primary": "#aac7fd",
+                        "surface-dim": "#d9dadb",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary-container": "#59000d",
+                        "secondary-fixed-dim": "#eec145",
+                        "on-primary-container": "#7490c3",
+                        "background": "#f8f9fa",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#edeeef",
+                        "on-primary-fixed": "#001b3d",
+                        "on-secondary-fixed": "#251a00",
+                        "secondary-container": "#fecf51",
+                        "tertiary-fixed": "#ffdad8",
+                        "primary-fixed-dim": "#aac7fd",
+                        "tertiary-fixed-dim": "#ffb3b1",
+                        "on-secondary-container": "#735800",
+                        "on-surface": "#191c1d",
+                        "surface-tint": "#415f8f",
+                        "on-secondary-fixed-variant": "#594400",
+                        "primary-fixed": "#d6e3ff",
+                        "on-tertiary-fixed": "#410007",
+                        "surface-variant": "#e1e3e4",
+                        "on-primary-fixed-variant": "#284775",
+                        "surface-bright": "#f8f9fa",
+                        "error": "#ba1a1a",
+                        "secondary": "#765a00",
+                        "outline": "#747780",
+                        "primary-container": "#002855"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "gutter": "24px",
+                        "container-max": "1200px",
+                        "md": "24px",
+                        "lg": "48px",
+                        "base": "8px",
+                        "xl": "80px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-sm": ["Public Sans"],
+                        "button": ["Public Sans"],
+                        "body-lg": ["Public Sans"],
+                        "label-bold": ["Public Sans"],
+                        "body-md": ["Public Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "button": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(248, 249, 250, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(222, 226, 230, 0.5);
+            box-shadow: 0px 4px 12px rgba(0, 40, 85, 0.05);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+        @media (min-width: 768px) {
+            .bento-wide { grid-column: span 2; }
+            .bento-tall { grid-row: span 2; }
+        }
+        .hover-lift {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-2px);
+            box-shadow: 0px 8px 16px rgba(0, 40, 85, 0.08);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased pt-16 pb-20 md:pb-0 min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface shadow-sm">
+<div class="flex justify-between items-center px-gutter h-16 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+<span class="font-headline-md text-headline-md text-primary uppercase tracking-tight">Assemblywoman</span>
+</div>
+<!-- Desktop Nav (Hidden on Mobile) -->
+<nav class="hidden md:flex items-center gap-md">
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Home</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Legislation</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">News</a>
+<a class="font-label-bold text-label-bold text-primary border-b-2 border-secondary pb-1 opacity-80 transition-opacity" href="#">Voting Info</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Contact</a>
+</nav>
+<button class="text-primary hover:text-secondary transition-colors duration-200">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-gutter py-lg">
+<!-- Hero Section -->
+<section class="mb-lg text-center md:text-left relative overflow-hidden rounded-xl bg-surface-container-low p-md md:p-lg border border-outline-variant/30 flex flex-col md:flex-row items-center gap-lg">
+<div class="flex-1 z-10">
+<h1 class="font-display-lg text-display-lg text-primary mb-sm">Voting Information Center</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-md max-w-2xl">
+                    Participating in our democracy is your fundamental right. Find everything you need to register, locate your polling place, and understand the upcoming elections.
+                </p>
+<div class="flex flex-wrap gap-sm justify-center md:justify-start">
+<button class="bg-primary text-on-primary font-button text-button px-6 py-3 rounded-full hover:bg-primary-container transition-colors shadow-sm">
+                        Register to Vote Now
+                    </button>
+<button class="bg-secondary-container text-on-secondary-container font-button text-button px-6 py-3 rounded-full hover:bg-secondary-fixed transition-colors shadow-sm">
+                        Check Registration Status
+                    </button>
+</div>
+</div>
+<div class="flex-1 w-full md:w-auto">
+<div class="bg-cover bg-center w-full h-64 md:h-80 rounded-lg shadow-sm" data-alt="A bright, optimistic flat lay of voting materials, including a ballot box, 'I Voted' stickers, and a registration form, arranged neatly on a clean white surface. The lighting is crisp and modern, reflecting a sense of civic duty and clear government communication. The color palette incorporates deep navy and subtle gold accents to match the brand identity." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuByW0bxTQYjDM3aM5aaN-xRH7kWgZ9pIpw2OFBsM75HHUR9WNbc35mgYf0kwxKi7lCdnNGybTqEPQW4akFDZS3aUjreG3nQmX4phXM9GQ6zWd9RCLFTOcnybuyPUR8NgY8OkOtLJUk85meex_ctRqu1H8nYdTS6_6167NK3rdQ5pnsu6d7lSqrMexzi8d8n9gOhyRQ62tALcEHEGtlLJAM29XzxxNF3j0NmHhsBiB83IqTMj7cHvj4')"></div>
+</div>
+</section>
+<!-- Bento Grid Actions & Dates -->
+<section class="bento-grid mb-lg">
+<!-- Registration Card -->
+<a class="glass-card rounded-xl p-md flex flex-col justify-between hover-lift group" href="#">
+<div>
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center mb-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-primary-fixed" style="font-variation-settings: 'FILL' 1;">how_to_reg</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-xs">Voter Registration</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Update your address, register for the first time, or change your party affiliation.</p>
+</div>
+<div class="mt-md flex items-center text-primary font-button text-button">
+                    Start Process <span class="material-symbols-outlined ml-xs text-sm">arrow_forward</span>
+</div>
+</a>
+<!-- Polling Location -->
+<a class="glass-card rounded-xl p-md flex flex-col justify-between hover-lift group" href="#">
+<div>
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center mb-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-secondary-fixed" style="font-variation-settings: 'FILL' 1;">pin_drop</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-xs">Find Your Polling Place</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Locate your early voting center or Election Day polling location, and view wait times.</p>
+</div>
+<div class="mt-md flex items-center text-primary font-button text-button">
+                    Lookup Location <span class="material-symbols-outlined ml-xs text-sm">arrow_forward</span>
+</div>
+</a>
+<!-- Upcoming Dates (Tall) -->
+<div class="glass-card rounded-xl p-md bento-tall flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-md border-b border-outline-variant/30 pb-sm">Upcoming Deadlines</h3>
+<ul class="flex flex-col gap-sm flex-grow">
+<li class="flex items-start gap-sm pb-sm border-b border-outline-variant/20">
+<div class="bg-error-container text-on-error-container font-label-bold text-label-bold rounded px-2 py-1 mt-1 text-center min-w-[60px]">
+                            OCT 21
+                        </div>
+<div>
+<p class="font-button text-button text-primary">Registration Deadline</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Last day to register online or by mail.</p>
+</div>
+</li>
+<li class="flex items-start gap-sm pb-sm border-b border-outline-variant/20">
+<div class="bg-secondary-fixed text-on-secondary-fixed font-label-bold text-label-bold rounded px-2 py-1 mt-1 text-center min-w-[60px]">
+                            OCT 26
+                        </div>
+<div>
+<p class="font-button text-button text-primary">Early Voting Begins</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Polls open for early in-person voting across the district.</p>
+</div>
+</li>
+<li class="flex items-start gap-sm pb-sm border-b border-outline-variant/20">
+<div class="bg-surface-container-high text-on-surface font-label-bold text-label-bold rounded px-2 py-1 mt-1 text-center min-w-[60px]">
+                            NOV 05
+                        </div>
+<div>
+<p class="font-button text-button text-primary">Election Day</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Polls open 6:00 AM to 9:00 PM.</p>
+</div>
+</li>
+</ul>
+<button class="mt-md w-full border-2 border-primary text-primary bg-transparent font-button text-button py-2 rounded-full hover:bg-surface-container-low transition-colors">
+                    Add Dates to Calendar
+                </button>
+</div>
+<!-- Election Info (Wide) -->
+<a class="glass-card rounded-xl p-md bento-wide flex flex-col sm:flex-row items-center gap-md hover-lift group" href="#">
+<div class="flex-1">
+<div class="flex items-center gap-sm mb-xs">
+<span class="material-symbols-outlined text-primary">description</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">What's on the Ballot?</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-sm">Review sample ballots, read about state propositions, and learn about local measures before you head to the polls.</p>
+<span class="text-primary font-button text-button inline-flex items-center group-hover:underline">View Election Guide <span class="material-symbols-outlined ml-xs text-sm">arrow_forward</span></span>
+</div>
+<div class="w-full sm:w-1/3 h-32 rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A close-up view of a sample ballot document resting on a wooden desk next to a pen. The focus is soft, highlighting the official seal and the structured layout of the voting document, conveying a sense of preparation and civic duty in a bright, modern setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFGaFyUry5waOqls7HuPQx0gNIrImVw6k3gHUdnH-wEmHVMhO1yL5ayg8xI7vUmfjtcLPCXrEW1g2jURD1ETs28XmOtMIx6AvOFm6LwZw-IW2lZq1jtlpZNOig_-I7u3_lOLUJG5Uqt9KZVa68I8-Lsz24UJkIm_R5-DkHWlE9myuk4rQifLRVKZ95yHQXPrrc5H_ch4Ck9KLZ8ukHt-NRH6GFqaRermn3kTMRxWrY0t-YCw44kx8"/>
+</div>
+</a>
+</section>
+<!-- Your Vote Matters -->
+<section class="bg-primary text-on-primary rounded-xl p-lg flex flex-col md:flex-row items-center gap-lg">
+<div class="flex-1">
+<h2 class="font-display-lg text-display-lg mb-sm">Your Vote Matters.</h2>
+<p class="font-body-lg text-body-lg opacity-90 mb-md">
+                    "Democracy is not a state. It is an act, and each generation must do its part to help build what we called the Beloved Community." 
+                </p>
+<p class="font-body-md text-body-md italic opacity-75">— John Lewis</p>
+</div>
+<div class="flex-1 grid grid-cols-2 gap-sm">
+<div class="bg-on-primary/10 rounded-lg p-sm text-center">
+<div class="font-headline-md text-headline-md text-secondary-fixed">84%</div>
+<div class="font-body-sm text-body-sm">District Turnout (2020)</div>
+</div>
+<div class="bg-on-primary/10 rounded-lg p-sm text-center">
+<div class="font-headline-md text-headline-md text-secondary-fixed">12</div>
+<div class="font-body-sm text-body-sm">Local Measures</div>
+</div>
+<div class="bg-on-primary/10 rounded-lg p-sm text-center col-span-2">
+<div class="font-body-sm text-body-sm mb-xs">Need help voting or require accommodations?</div>
+<a class="font-button text-button text-secondary-fixed hover:underline" href="#">Contact the Board of Elections</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-lg bg-primary dark:bg-on-primary-fixed text-on-primary dark:text-primary-fixed py-lg px-gutter flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto font-body-sm text-body-sm pb-28 md:pb-lg">
+<div class="font-headline-sm text-headline-sm text-on-primary mb-md md:mb-0">
+            Assemblywoman
+        </div>
+<div class="text-on-primary/80 mb-md md:mb-0 text-center md:text-left">
+            © 2024 Office of the Assemblywoman. All Rights Reserved.
+        </div>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#">Accessibility</a>
+<a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#">Terms of Service</a>
+<a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#">District Map</a>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-2 bg-surface-container dark:bg-surface-container-highest shadow-[0_-4px_12px_rgba(0,40,85,0.05)] rounded-t-xl md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">home</span>
+<span class="font-label-bold text-label-bold text-[10px] mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">gavel</span>
+<span class="font-label-bold text-label-bold text-[10px] mt-1">Legislation</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">newspaper</span>
+<span class="font-label-bold text-label-bold text-[10px] mt-1">News</span>
+</a>
+<!-- Mapping Voting Info intent to a visible active state if needed, but per JSON labels: Home, Legislation, News, Contact. Since Voting Info isn't in JSON BottomNav, leaving inactive or adding if strictly needed. JSON strictly dictates labels. -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">mail</span>
+<span class="font-label-bold text-label-bold text-[10px] mt-1">Contact</span>
+</a>
+</nav>
+</body></html>

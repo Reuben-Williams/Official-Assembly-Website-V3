@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Assemblywoman - Social Media Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Public+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed-variant": "#92001c",
+                      "on-tertiary": "#ffffff",
+                      "on-surface-variant": "#43474f",
+                      "primary": "#001430",
+                      "on-error": "#ffffff",
+                      "surface-container-low": "#f3f4f5",
+                      "surface": "#f8f9fa",
+                      "inverse-surface": "#2e3132",
+                      "secondary-fixed": "#ffdf95",
+                      "on-primary": "#ffffff",
+                      "tertiary": "#320004",
+                      "inverse-on-surface": "#f0f1f2",
+                      "error-container": "#ffdad6",
+                      "on-background": "#191c1d",
+                      "on-tertiary-container": "#ff4f59",
+                      "on-error-container": "#93000a",
+                      "surface-container-high": "#e7e8e9",
+                      "outline-variant": "#c4c6d0",
+                      "inverse-primary": "#aac7fd",
+                      "surface-dim": "#d9dadb",
+                      "on-secondary": "#ffffff",
+                      "surface-container-highest": "#e1e3e4",
+                      "tertiary-container": "#59000d",
+                      "secondary-fixed-dim": "#eec145",
+                      "on-primary-container": "#7490c3",
+                      "background": "#f8f9fa",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container": "#edeeef",
+                      "on-primary-fixed": "#001b3d",
+                      "on-secondary-fixed": "#251a00",
+                      "secondary-container": "#fecf51",
+                      "tertiary-fixed": "#ffdad8",
+                      "primary-fixed-dim": "#aac7fd",
+                      "tertiary-fixed-dim": "#ffb3b1",
+                      "on-secondary-container": "#735800",
+                      "on-surface": "#191c1d",
+                      "surface-tint": "#415f8f",
+                      "on-secondary-fixed-variant": "#594400",
+                      "primary-fixed": "#d6e3ff",
+                      "on-tertiary-fixed": "#410007",
+                      "surface-variant": "#e1e3e4",
+                      "on-primary-fixed-variant": "#284775",
+                      "surface-bright": "#f8f9fa",
+                      "error": "#ba1a1a",
+                      "secondary": "#765a00",
+                      "outline": "#747780",
+                      "primary-container": "#002855"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xs": "4px",
+                      "gutter": "24px",
+                      "container-max": "1200px",
+                      "md": "24px",
+                      "lg": "48px",
+                      "base": "8px",
+                      "xl": "80px",
+                      "sm": "12px"
+              },
+              "fontFamily": {
+                      "display-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "headline-sm": [
+                              "Playfair Display"
+                      ],
+                      "body-sm": [
+                              "Public Sans"
+                      ],
+                      "button": [
+                              "Public Sans"
+                      ],
+                      "body-lg": [
+                              "Public Sans"
+                      ],
+                      "label-bold": [
+                              "Public Sans"
+                      ],
+                      "body-md": [
+                              "Public Sans"
+                      ],
+                      "headline-md": [
+                              "Playfair Display"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ]
+              },
+              "fontSize": {
+                      "display-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-sm": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "button": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-bold": [
+                              "14px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+        .material-symbols-outlined.filled {
+          font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased pt-16 pb-20 md:pb-0">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full bg-surface shadow-sm z-50">
+<div class="flex justify-between items-center px-gutter h-16 w-full max-w-container-max mx-auto">
+<button aria-label="Menu" class="text-primary hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="account_balance">account_balance</span>
+</button>
+<div class="font-headline-md text-headline-md text-primary uppercase tracking-tight">Assemblywoman</div>
+<button aria-label="Search" class="text-primary hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-container-max mx-auto px-4 md:px-gutter pt-lg pb-xl">
+<!-- Hero Section -->
+<section class="text-center mb-xl">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-md">Connect With Us</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-lg">Stay updated on the latest legislative news, community events, and behind-the-scenes moments from the Assemblywoman's office.</p>
+<!-- Global Social Action Buttons -->
+<div class="flex flex-wrap justify-center gap-4">
+<a class="flex items-center gap-2 bg-primary text-on-primary font-button text-button px-6 py-3 rounded-full hover:shadow-[0_6px_16px_rgba(0,20,48,0.15)] hover:-translate-y-0.5 transition-all duration-300" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+                    Follow on Facebook
+                </a>
+<a class="flex items-center gap-2 bg-primary text-on-primary font-button text-button px-6 py-3 rounded-full hover:shadow-[0_6px_16px_rgba(0,20,48,0.15)] hover:-translate-y-0.5 transition-all duration-300" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"></path></svg>
+                    Follow on Instagram
+                </a>
+<a class="flex items-center gap-2 bg-primary text-on-primary font-button text-button px-6 py-3 rounded-full hover:shadow-[0_6px_16px_rgba(0,20,48,0.15)] hover:-translate-y-0.5 transition-all duration-300" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+                    Follow on X
+                </a>
+</div>
+</section>
+<!-- Social Feed Bento Grid -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[minmax(180px,auto)]">
+<!-- Featured Instagram Post (Large) -->
+<article class="col-span-1 md:col-span-8 row-span-2 bg-surface rounded-xl overflow-hidden shadow-[0_4px_12px_rgba(0,40,85,0.05)] hover:shadow-[0_8px_24px_rgba(0,40,85,0.1)] transition-all duration-300 border border-outline-variant flex flex-col md:flex-row group">
+<div class="md:w-3/5 h-64 md:h-full relative overflow-hidden">
+<div class="bg-cover bg-center w-full h-full transform group-hover:scale-105 transition-transform duration-700" data-alt="A bright, professional photograph of an Assemblywoman speaking confidently at a modern community town hall meeting. The room is filled with attentive constituents. Natural light streams in through large windows, creating a warm, humanist light-mode aesthetic. High contrast, clean composition, professional but approachable mood. Navy and gold subtle accents in the room decor." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCExKlmTIVf5A_SUb_dktBAHE14vKsEvRstDcB9owz6CSke--HqgGxiODoOl55wlBS4Gp6moRV0fcCFfSV-0iyUJ8umZ7XHfYvJGfQO4S4SRQgw5Xyx7J8e1Q1a1WP3xA8eTJCy9l0S2oMMc1BnICMs-OIZWfehTBzplu1f1AbjY2t0zoWWWC2tmAI4W-lGDVIAoa0pCbI9OHJUOW-fD1HWthWDTzGNzvcp9pjiWJ7s4K0M0bvuW_s')"></div>
+<div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm rounded-full p-2 flex items-center justify-center">
+<svg class="w-5 h-5 text-primary" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" fill="currentColor"></path></svg>
+</div>
+</div>
+<div class="md:w-2/5 p-md flex flex-col bg-surface">
+<div class="flex items-center gap-3 mb-4 border-b border-outline-variant pb-3">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="A small, professional headshot avatar of an Assemblywoman in a navy blazer against a light grey background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuACI0GkoDLTw2n5c3DqiYJ83aqILeQLPqVzoy7RYPuPdxW2pEsnUkAR6Y5iGTZWw6THOYsxWZR-sgnEXzO8DoxE8i0XmQ8HvX13ka8hLCC52_1gyQdvwBN1tV90tWrl2O_nXZK0FbEQTDNff0YJXeIltExJWDJfHYNDTbekwlMK3ZIyF-j3eKBg5L3C_Jqoz6mc-AJ3TmpnsZadt7DLkgZJsOQyO7uLUV39Vrjlz27fBywFBcviLL4"/>
+<div>
+<p class="font-label-bold text-label-bold text-primary">@assemblywoman</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">2 hours ago</p>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-4 flex-grow">Incredible turnout at today's town hall on District 4 housing initiatives. Thank you to everyone who showed up to make your voices heard. We are committed to finding sustainable solutions together. #CommunityFirst #HousingForAll</p>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="flex items-center gap-1 font-body-sm text-body-sm"><span class="material-symbols-outlined text-[20px]" data-icon="favorite">favorite</span> 1.2k</span>
+<span class="flex items-center gap-1 font-body-sm text-body-sm"><span class="material-symbols-outlined text-[20px]" data-icon="chat_bubble">chat_bubble</span> 84</span>
+</div>
+</div>
+</article>
+<!-- X/Twitter Post (Small) -->
+<article class="col-span-1 md:col-span-4 row-span-1 bg-surface-container-low rounded-xl p-md shadow-[0_4px_12px_rgba(0,40,85,0.05)] border border-outline-variant flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-2">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="A small, professional headshot avatar of an Assemblywoman." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGHy6mHoKbJ9VJInuRR4TUkj7wULtoR_aYKkRzIbyhQLCSPo_kj26Fbs9wElIoXVd2E5kTPD7vzqqCFqbD_Q6xYUcovVCuYeV-fC2z83GwGg-IwqiiAFxIcioKBK13xKRX4hZVEPk_DwuIggUCD5y3KNJ2QL3YSDWpgkoQfSovcAW2X8UBHFyzRKU0T_BU8_gX4mxmjwnTC60mqOq5QO5A8RNb4chOoje3jd3s7nTPI2JlRuZKbM4"/>
+<div>
+<p class="font-label-bold text-label-bold text-primary leading-tight">Assemblywoman</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-tight">@assemblywoman</p>
+</div>
+</div>
+<svg class="w-4 h-4 text-primary" viewbox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" fill="currentColor"></path></svg>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-3">Just introduced Bill AB-204 to support local small businesses with specialized grants. Small business is the backbone of our economy. 🏛️💼 Read more about the proposal here: [Link]</p>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">10:42 AM · Oct 24, 2024</p>
+</article>
+<!-- Facebook Event Post (Medium) -->
+<article class="col-span-1 md:col-span-4 row-span-1 bg-surface rounded-xl overflow-hidden shadow-[0_4px_12px_rgba(0,40,85,0.05)] border border-outline-variant flex flex-col">
+<div class="h-32 relative overflow-hidden bg-surface-container">
+<div class="bg-cover bg-center w-full h-full" data-alt="A graphic flyer design for a local park cleanup event. The design features a modern corporate aesthetic with a humanist touch, utilizing navy blue and warm gold accents against a clean white background. Minimalist icons of trees and hands. High contrast, professional layout." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCxwF7XNF0JzCKEx6jo7EslQpADJmBlb_AB_aLNGLfThJwBoNhLbovEtTbAaGixkOQ_KCsCRCx_6eVdU7uU6Fl4j1bgCpJJGEXq3KZITnmkH4qrIZRPQMLomtCiv5ZqKcgx6xuzY0nAfyyqbsaYYqEnZnzH1ujNi2uZQa9xgx1XTriTuBHPw1fuG01ox4t29E1oMSf9YGevxbdailvMNWzY8pzbPQs6j_ZcXs0Tn0OsMONdN7hga8E')"></div>
+</div>
+<div class="p-md bg-surface flex-grow flex flex-col">
+<div class="flex items-center gap-2 mb-2">
+<svg class="w-4 h-4 text-[#1877F2]" viewbox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" fill="currentColor"></path></svg>
+<p class="font-label-bold text-label-bold text-primary">Upcoming Event</p>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Annual District Park Cleanup</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Saturday, 9:00 AM at Centennial Park</p>
+<button class="mt-auto w-full border-2 border-primary text-primary font-button text-button py-2 rounded-lg hover:bg-primary/5 transition-colors">Interested</button>
+</div>
+</article>
+<!-- Newsletter Signup (Call to Action Card) -->
+<article class="col-span-1 md:col-span-8 row-span-1 bg-primary text-on-primary rounded-xl p-md shadow-[0_4px_12px_rgba(0,40,85,0.05)] flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
+<!-- Abstract background element -->
+<div class="absolute -right-20 -top-20 w-64 h-64 bg-secondary opacity-10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="z-10 md:w-1/2">
+<h3 class="font-headline-md text-headline-md mb-2">Get the latest updates directly</h3>
+<p class="font-body-md text-body-md text-on-primary/80">Sign up for our weekly newsletter to stay informed on legislation and community resources without relying on social algorithms.</p>
+</div>
+<div class="z-10 md:w-1/2 w-full">
+<form class="flex flex-col sm:flex-row gap-2 w-full">
+<label class="sr-only" for="email">Email address</label>
+<input class="flex-grow bg-surface text-on-surface px-4 py-3 rounded-lg border border-outline focus:ring-2 focus:ring-secondary focus:border-secondary font-body-md text-body-md outline-none" id="email" placeholder="Your email address" type="email"/>
+<button class="bg-secondary text-on-secondary-container font-button text-button px-6 py-3 rounded-lg hover:bg-secondary-container transition-colors whitespace-nowrap" type="submit">Subscribe</button>
+</form>
+</div>
+</article>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full rounded-t-xl md:hidden bg-surface-container shadow-[0_-4px_12px_rgba(0,40,85,0.05)] z-50">
+<div class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-2">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high px-4 py-1 rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-label-bold text-label-bold">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high px-4 py-1 rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="gavel">gavel</span>
+<span class="font-label-bold text-label-bold">Legislation</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined filled mb-1" data-icon="newspaper">newspaper</span>
+<span class="font-label-bold text-label-bold">News</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high px-4 py-1 rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="mail">mail</span>
+<span class="font-label-bold text-label-bold">Contact</span>
+</a>
+</div>
+</nav>
+<!-- Footer -->
+<footer class="w-full mt-lg bg-primary mb-20 md:mb-0">
+<div class="w-full py-lg px-gutter flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto gap-8">
+<div class="font-headline-sm text-headline-sm text-on-primary">Assemblywoman</div>
+<nav class="flex flex-wrap justify-center gap-6">
+<a class="font-body-sm text-body-sm text-on-primary/80 hover:text-secondary-container transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-primary/80 hover:text-secondary-container transition-colors" href="#">Accessibility</a>
+<a class="font-body-sm text-body-sm text-on-primary/80 hover:text-secondary-container transition-colors" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-on-primary/80 hover:text-secondary-container transition-colors" href="#">District Map</a>
+</nav>
+<div class="font-body-sm text-body-sm text-on-primary/80 text-center md:text-right">
+                © 2024 Office of the Assemblywoman. All Rights Reserved.
+            </div>
+</div>
+</footer>
+</body></html>

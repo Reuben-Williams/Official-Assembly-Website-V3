@@ -1,0 +1,8 @@
+.next/
+out/
+node_modules/
+.env*.local
+*.tsbuildinfo
+_contact_*.jpg
+qa-*.png
+next-dev*.log

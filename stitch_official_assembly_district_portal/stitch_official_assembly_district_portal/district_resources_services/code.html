@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "error-container": "#ffdad6",
+                      "on-background": "#191c1d",
+                      "on-primary-fixed": "#001b3d",
+                      "on-primary-fixed-variant": "#284775",
+                      "primary": "#001430",
+                      "secondary-fixed-dim": "#eec145",
+                      "secondary-fixed": "#ffdf95",
+                      "primary-container": "#002855",
+                      "error": "#ba1a1a",
+                      "on-surface-variant": "#43474f",
+                      "on-secondary-container": "#735800",
+                      "background": "#f8f9fa",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed": "#ffdad8",
+                      "primary-fixed-dim": "#aac7fd",
+                      "surface-container": "#edeeef",
+                      "surface-tint": "#415f8f",
+                      "tertiary-container": "#59000d",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-fixed": "#410007",
+                      "on-error-container": "#93000a",
+                      "secondary-container": "#fecf51",
+                      "surface-dim": "#d9dadb",
+                      "tertiary-fixed-dim": "#ffb3b1",
+                      "inverse-primary": "#aac7fd",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary": "#765a00",
+                      "surface-bright": "#f8f9fa",
+                      "surface-container-highest": "#e1e3e4",
+                      "outline-variant": "#c4c6d0",
+                      "on-error": "#ffffff",
+                      "primary-fixed": "#d6e3ff",
+                      "on-primary-container": "#7490c3",
+                      "surface-container-high": "#e7e8e9",
+                      "outline": "#747780",
+                      "inverse-on-surface": "#f0f1f2",
+                      "on-tertiary-fixed-variant": "#92001c",
+                      "surface-container-low": "#f3f4f5",
+                      "surface": "#f8f9fa",
+                      "on-secondary-fixed": "#251a00",
+                      "on-secondary-fixed-variant": "#594400",
+                      "on-tertiary": "#ffffff",
+                      "inverse-surface": "#2e3132",
+                      "on-surface": "#191c1d",
+                      "on-tertiary-container": "#ff4f59",
+                      "surface-variant": "#e1e3e4",
+                      "tertiary": "#320004"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "sm": "12px",
+                      "container-max": "1200px",
+                      "md": "24px",
+                      "base": "8px",
+                      "lg": "48px",
+                      "gutter": "24px",
+                      "xs": "4px",
+                      "xl": "80px"
+              },
+              "fontFamily": {
+                      "label-bold": [
+                              "Public Sans"
+                      ],
+                      "button": [
+                              "Public Sans"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ],
+                      "headline-md": [
+                              "Playfair Display"
+                      ],
+                      "display-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "headline-sm": [
+                              "Playfair Display"
+                      ],
+                      "body-md": [
+                              "Public Sans"
+                      ],
+                      "body-sm": [
+                              "Public Sans"
+                      ],
+                      "body-lg": [
+                              "Public Sans"
+                      ]
+              },
+              "fontSize": {
+                      "label-bold": [
+                              "14px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "button": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-sm": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      }catch(_e){}</script></head><body class="bg-background text-on-background antialiased min-h-screen flex flex-col pb-24 md:pb-0">
+<!-- Navigation Drawer (Mobile Overlay) -->
+<!-- Top App Bar -->
+<header class="w-full sticky top-0 z-30 bg-background dark:bg-on-background shadow-sm">
+<div class="flex justify-between items-center h-16 px-4 md:px-gutter max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<a class="font-headline-sm text-headline-sm-mobile md:text-headline-sm text-primary dark:text-primary-fixed-dim uppercase tracking-wider font-bold" href="#">Assemblywoman Office</a>
+</div>
+<!-- Desktop Nav Cluster -->
+<nav aria-label="Main Navigation" class="hidden md:flex items-center gap-6">
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-bold text-label-bold py-2" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-bold text-label-bold py-2" href="#">About</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-bold text-label-bold py-2" href="#">News</a>
+<a aria-current="page" class="text-primary dark:text-secondary-fixed border-b-2 border-secondary-fixed hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-bold text-label-bold py-2" href="#">Resources</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-bold text-label-bold py-2" href="#">Contact</a>
+</nav>
+<button class="text-primary dark:text-primary-fixed-dim hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors cursor-pointer transition-transform duration-200 active:scale-95 p-2 -mr-2 rounded-full focus:outline-none focus:ring-2 focus:ring-secondary-fixed">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-4 md:px-gutter py-lg md:py-xl grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Page Header & Search -->
+<div class="col-span-1 md:col-span-12 mb-md">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-sm">Resources</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mb-lg">Access essential state services, find constituent resources, and get everything you need from your state government.</p>
+<div class="relative w-full max-w-2xl">
+<span class="absolute inset-y-0 left-0 flex items-center pl-4 text-outline">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</span>
+<input class="w-full pl-12 pr-4 py-4 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary-container focus:border-transparent font-body-md text-body-md shadow-sm transition-shadow hover:shadow-md" placeholder="Search for forms, services, or information..." type="text"/>
+<button class="absolute inset-y-1 right-1 bg-primary text-on-primary px-6 rounded-full font-button text-button hover:bg-primary-container transition-colors shadow-sm">Search</button>
+</div>
+</div>
+<!-- Services Categorized List -->
+<section class="col-span-1 md:col-span-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter gap-y-lg">
+<!-- State Services -->
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-surface-tint" data-icon="account_balance">account_balance</span>
+<h3 class="font-label-bold text-label-bold text-on-background text-lg uppercase tracking-wider">State Services</h3>
+</div>
+<ul class="flex flex-col border border-outline-variant rounded-xl overflow-hidden bg-surface-container-lowest">
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Department of Motor Vehicles (DMV)</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</a>
+</li>
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Unemployment Benefits</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</a>
+</li>
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Health Insurance Marketplace</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</a>
+</li>
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Tax Information &amp; Filing</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</a>
+</li>
+</ul>
+</div>
+<!-- Constituent Services -->
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-surface-tint" data-icon="handshake">handshake</span>
+<h3 class="font-label-bold text-label-bold text-on-background text-lg uppercase tracking-wider">Constituent Services</h3>
+</div>
+<ul class="flex flex-col border border-outline-variant rounded-xl overflow-hidden bg-surface-container-lowest">
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Help with a State Agency</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</a>
+</li>
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Request a Commendation or Greeting</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</a>
+</li>
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Tour the State Capitol</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</a>
+</li>
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Internship Opportunities</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</a>
+</li>
+</ul>
+</div>
+<!-- Forms -->
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-surface-tint" data-icon="description">description</span>
+<h3 class="font-label-bold text-label-bold text-on-background text-lg uppercase tracking-wider">Forms</h3>
+</div>
+<ul class="flex flex-col border border-outline-variant rounded-xl overflow-hidden bg-surface-container-lowest">
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline" data-icon="picture_as_pdf">picture_as_pdf</span>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Casework Authorization Form</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="download">download</span>
+</a>
+</li>
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline" data-icon="feed">feed</span>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Grant Support Request</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="open_in_new">open_in_new</span>
+</a>
+</li>
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline" data-icon="feed">feed</span>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Event Scheduling Request</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="open_in_new">open_in_new</span>
+</a>
+</li>
+</ul>
+</div>
+<!-- District Resources -->
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-surface-tint" data-icon="map">map</span>
+<h3 class="font-label-bold text-label-bold text-on-background text-lg uppercase tracking-wider">District Resources</h3>
+</div>
+<ul class="flex flex-col border border-outline-variant rounded-xl overflow-hidden bg-surface-container-lowest">
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Local Food Banks &amp; Pantries</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</a>
+</li>
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Housing Assistance Programs</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</a>
+</li>
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Veteran Services Directory</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</a>
+</li>
+</ul>
+</div>
+<!-- Contact Offices -->
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-surface-tint" data-icon="business">business</span>
+<h3 class="font-label-bold text-label-bold text-on-background text-lg uppercase tracking-wider">Contact Offices</h3>
+</div>
+<ul class="flex flex-col border border-outline-variant rounded-xl overflow-hidden bg-surface-container-lowest">
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Capitol Office</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</a>
+</li>
+<li class="border-b border-outline-variant last:border-b-0">
+<a class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors group min-h-[44px]" href="#">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">District Office</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-lg border-t border-outline-variant bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-md px-4 md:px-gutter py-lg max-w-container-max mx-auto">
+<div class="flex flex-col gap-sm">
+<span class="font-headline-sm text-headline-sm text-on-primary font-bold">Assemblywoman Office</span>
+<p class="font-body-sm text-body-sm text-on-primary/80">© 2024 State Assembly. All Rights Reserved.</p>
+</div>
+<div class="flex flex-col gap-2">
+<a class="font-body-sm text-body-sm text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">Contact</a>
+<a class="font-body-sm text-body-sm text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">Office Hours</a>
+</div>
+<div class="flex flex-col gap-2">
+<a class="font-body-sm text-body-sm text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">Facebook</a>
+<a class="font-body-sm text-body-sm text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">Instagram</a>
+<a class="font-body-sm text-body-sm text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">X</a>
+</div>
+<div class="flex flex-col gap-2">
+<a class="font-body-sm text-body-sm text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">Newsletter</a>
+<a class="font-body-sm text-body-sm text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">ADA Policy</a>
+<a class="font-body-sm text-body-sm text-on-primary/80 hover:text-secondary-fixed hover:underline transition-all cursor-pointer" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+<!-- Bottom Navigation Bar (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-2 bg-surface-container dark:bg-surface-container-highest shadow-[0_-4px_12px_rgba(0,40,85,0.05)] rounded-t-xl md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high active:scale-95 transition-transform p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-label-bold text-[10px] uppercase tracking-wider">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high active:scale-95 transition-transform p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="gavel">gavel</span>
+<span class="font-label-bold text-[10px] uppercase tracking-wider">Legislation</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="newspaper">newspaper</span>
+<span class="font-label-bold text-[10px] uppercase tracking-wider">News</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high active:scale-95 transition-transform p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="mail">mail</span>
+<span class="font-label-bold text-[10px] uppercase tracking-wider">Contact</span>
+</a>
+</nav>
+<script class="">
+        // Drawer toggle logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const openBtn = document.getElementById('openDrawerBtn');
+            const closeBtn = document.getElementById('closeDrawerBtn');
+            const drawer = document.getElementById('navDrawer');
+            const overlay = document.getElementById('navDrawerOverlay');
+
+            function openDrawer() {
+                if(drawer && overlay) {
+                    drawer.classList.remove('-translate-x-full');
+                    overlay.classList.remove('hidden');
+                    // slight delay to allow display:block to apply before animating opacity
+                    setTimeout(() => {
+                        overlay.classList.remove('opacity-0');
+                    }, 10);
+                }
+            }
+
+            function closeDrawer() {
+                if(drawer && overlay) {
+                    drawer.classList.add('-translate-x-full');
+                    overlay.classList.add('opacity-0');
+                    setTimeout(() => {
+                        overlay.classList.add('hidden');
+                    }, 300);
+                }
+            }
+            if(openBtn) openBtn.addEventListener('click', openDrawer);
+            if(closeBtn) closeBtn.addEventListener('click', closeDrawer);
+            if(overlay) overlay.addEventListener('click', closeDrawer);
+        });
+    </script></body></html>
