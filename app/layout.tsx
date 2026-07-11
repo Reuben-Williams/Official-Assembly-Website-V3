@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Public_Sans } from "next/font/google";
 
+import { LanguageProvider, SiteTranslator } from "@/components/LanguageTranslator";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { site } from "@/lib/site";
@@ -32,12 +33,15 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" data-scroll-behavior="smooth">
       <body className={`${publicSans.variable} ${playfair.variable}`}>
-        <a className="skip-link" href="#main">
-          Skip to content
-        </a>
-        <SiteHeader />
-        <main id="main">{children}</main>
-        <SiteFooter />
+        <LanguageProvider>
+          <SiteTranslator />
+          <a className="skip-link" href="#main">
+            Skip to content
+          </a>
+          <SiteHeader />
+          <main id="main">{children}</main>
+          <SiteFooter />
+        </LanguageProvider>
       </body>
     </html>
   );

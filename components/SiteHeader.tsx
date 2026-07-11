@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Menu, Search, X } from "lucide-react";
 import { useState } from "react";
 
+import { LanguageToggle } from "@/components/LanguageTranslator";
 import { site, siteRoutes } from "@/lib/site";
 
 export function SiteHeader() {
@@ -32,6 +33,7 @@ export function SiteHeader() {
           <Link className="button-secondary" href="/contact">
             Get Help
           </Link>
+          <LanguageToggle />
           <button className="icon-button" aria-label="Search">
             <Search size={19} />
           </button>
