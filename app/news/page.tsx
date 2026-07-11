@@ -12,7 +12,7 @@ export default function NewsPage() {
       <PageHero
         label="News & District Alerts"
         title="Updates residents can scan and trust."
-        text="Static demo content is organized as structured cards so Supabase can later provide live posts, emergency alerts, and event announcements."
+        text="Updates are organized as structured cards for live posts, emergency alerts, and event announcements."
       />
       <section className="section">
         <div className="container news-grid">

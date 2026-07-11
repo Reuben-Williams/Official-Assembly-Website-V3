@@ -13,7 +13,7 @@ export default function NewsletterPage() {
       <PageHero
         label="Newsletter"
         title="Stay informed without hunting for updates."
-        text="The subscription flow is wired for a future Supabase table while remaining functional as a static GitHub Pages demo."
+        text="The subscription flow helps residents receive office updates, community news, and election reminders."
       />
       <section className="section">
         <div className="container split-grid">

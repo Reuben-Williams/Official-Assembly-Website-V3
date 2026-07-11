@@ -2,7 +2,7 @@
 
 import { FormEvent, useState } from "react";
 
-import { submitDemoForm } from "@/lib/supabase/forms";
+import { submitForm } from "@/lib/forms";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -16,7 +16,7 @@ export function NewsletterForm({ compact = false }: { compact?: boolean }) {
     setStatus("submitting");
 
     const formData = new FormData(form);
-    const result = await submitDemoForm("newsletter_signups", {
+    const result = await submitForm("newsletter_signups", {
       first_name: String(formData.get("firstName") || ""),
       last_name: String(formData.get("lastName") || ""),
       email: String(formData.get("email") || ""),

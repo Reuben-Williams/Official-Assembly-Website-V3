@@ -13,7 +13,7 @@ export default function VotingPage() {
       <PageHero
         label="Voting Information"
         title="Clear election information for every resident."
-        text="This demo keeps voting guidance high-level until the office confirms exact links, dates, and election-board resources."
+        text="Voting guidance stays high-level until the office confirms exact links, dates, and election-board resources."
       />
       <section className="section">
         <div className="container split-grid">

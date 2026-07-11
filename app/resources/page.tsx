@@ -11,7 +11,7 @@ export default function ResourcesPage() {
       <PageHero
         label="District Resources"
         title="One place to begin common service requests."
-        text="Resource categories are set up as structured content so the office can later manage links and descriptions from Supabase."
+        text="Resource categories are set up as structured content so the office can maintain links and descriptions clearly."
       />
       <section className="section">
         <div className="container grid-4">

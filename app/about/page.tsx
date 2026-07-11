@@ -13,7 +13,7 @@ export default function AboutPage() {
       <PageHero
         label="About the Assemblywoman"
         title="Leadership rooted in district service."
-        text="This page is structured for a polished owner demo now and can later be updated with confirmed biography, office history, committee work, and official district facts."
+        text="This page is structured for confirmed biography, office history, committee work, and official district facts."
       />
       <section className="section">
         <div className="container split-grid">
@@ -28,8 +28,8 @@ export default function AboutPage() {
               biography and office credentials should be reviewed with the owner before production launch.
             </p>
             <p>
-              The content model keeps biography, priorities, legislation, and recognitions separate so each can become
-              editable through Supabase later without rebuilding the page.
+              The content model keeps biography, priorities, legislation, and recognitions separate so each section can
+              be maintained clearly as the office grows.
             </p>
             <ButtonLink href="/contact">Contact the office</ButtonLink>
           </div>
@@ -41,8 +41,7 @@ export default function AboutPage() {
             <article className="service-card card" key={priority}>
               <h3>{priority}</h3>
               <p>
-                Priority copy is ready for final campaign or official-office review before moving from demo language to
-                verified public statements.
+                Priority copy is ready for final campaign or official-office review before publication.
               </p>
             </article>
           ))}

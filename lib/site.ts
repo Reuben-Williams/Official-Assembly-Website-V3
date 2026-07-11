@@ -24,7 +24,6 @@ export const site = {
   district: "New Jersey Legislative District 34",
   description:
     "A constituent-first digital office for news, resources, voting information, newsletter updates, and community services.",
-  githubPagesUrl: "https://reuben-williams.github.io/Official-Assembly-Website-V3/",
 };
 
 export const siteRoutes = [
@@ -112,7 +111,7 @@ export const alerts = [
   {
     icon: Megaphone,
     title: "District office updates",
-    text: "Watch this demo space for official office hours, event changes, and urgent local notices.",
+    text: "Watch this space for official office hours, event changes, and urgent local notices.",
   },
   {
     icon: CalendarDays,
@@ -122,7 +121,7 @@ export const alerts = [
   {
     icon: Scale,
     title: "Legislative tracking",
-    text: "Future Supabase content can power live bill updates and public issue categories.",
+    text: "Follow bill updates, public issue categories, and legislative priorities.",
   },
 ];
 
@@ -186,7 +185,7 @@ export const officeContacts = [
   {
     icon: Newspaper,
     title: "Press & Updates",
-    lines: ["Newsletter and social channels", "Future Supabase-backed announcements"],
+    lines: ["Newsletter and social channels", "Office announcements and press updates"],
   },
 ];
 
@@ -201,7 +200,7 @@ export const socialPosts = [
     title: "Election reminders",
     channel: "Facebook",
     image: images.election,
-    text: "Static demo cards can become real social embeds or curated posts after launch.",
+    text: "Election reminders, office announcements, and event notices can be highlighted here.",
   },
   {
     title: "Office announcements",

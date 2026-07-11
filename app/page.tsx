@@ -38,7 +38,7 @@ export default function HomePage() {
             </div>
             <div className="hero-card">
               <strong>Prepared for residents first.</strong>
-              <span>GitHub Pages demo now, Vercel and Supabase-ready when the final domain and data model are set.</span>
+              <span>Built for clear service, timely updates, and an accessible district office experience.</span>
             </div>
           </div>
         </div>
@@ -120,8 +120,8 @@ export default function HomePage() {
             <span className="section-label">Community Office</span>
             <h2>Built around events, services, and direct communication.</h2>
             <p>
-              The current demo keeps the site static for GitHub Pages while structuring the content so Vercel and
-              Supabase can later power live news, newsletter submissions, contact messages, and social updates.
+              The site is structured so news, newsletter submissions, contact messages, and social updates can grow
+              into a complete digital office.
             </p>
             <div className="stat-strip">
               <div>
@@ -148,8 +148,7 @@ export default function HomePage() {
             <span className="section-label">Stay Informed</span>
             <h2>Newsletter-ready, even before the database is connected.</h2>
             <p>
-              In demo mode, forms confirm locally. Once Supabase credentials and public insert policies are added, the
-              same form can write to the configured table.
+              Residents can sign up for timely updates on legislative action, public resources, and community events.
             </p>
           </div>
           <div className="form-panel">

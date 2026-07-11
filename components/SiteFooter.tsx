@@ -20,8 +20,8 @@ export function SiteFooter() {
           </nav>
         </div>
         <div className="footer-bottom">
-          Demo portal prepared for GitHub Pages, Vercel, and future Supabase-backed content. Office details and
-          domain pending final confirmation.
+          Official district portal prepared for public updates, constituent services, and community information. Office
+          details and domain pending final confirmation.
         </div>
       </div>
     </footer>

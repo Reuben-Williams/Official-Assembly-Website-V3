@@ -5,33 +5,32 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import { ContactForm } from "@/components/ContactForm";
 
-const submitDemoFormMock = vi.fn();
+const submitFormMock = vi.fn();
 
-vi.mock("@/lib/supabase/forms", () => ({
-  submitDemoForm: (...args: unknown[]) => submitDemoFormMock(...args),
+vi.mock("@/lib/forms", () => ({
+  submitForm: (...args: unknown[]) => submitFormMock(...args),
 }));
 
 describe("ContactForm", () => {
   beforeEach(() => {
-    submitDemoFormMock.mockReset();
+    submitFormMock.mockReset();
   });
 
-  it("shows the demo confirmation after asynchronous submission", async () => {
-    submitDemoFormMock.mockResolvedValue({
+  it("shows the confirmation after asynchronous submission", async () => {
+    submitFormMock.mockResolvedValue({
       ok: true,
-      mode: "demo",
-      message: "Demo saved locally. Add Supabase env vars to store submissions.",
+      message: "Your information has been received.",
     });
 
     render(<ContactForm />);
 
-    fireEvent.change(screen.getByLabelText("Full name"), { target: { value: "Demo Resident" } });
+    fireEvent.change(screen.getByLabelText("Full name"), { target: { value: "Resident Name" } });
     fireEvent.change(screen.getByLabelText("Email address"), { target: { value: "resident@example.com" } });
-    fireEvent.change(screen.getByLabelText("Message"), { target: { value: "Testing the static demo form." } });
+    fireEvent.change(screen.getByLabelText("Message"), { target: { value: "Testing the contact form." } });
     fireEvent.click(screen.getByRole("button", { name: "Send message" }));
 
     await waitFor(() => {
-      expect(screen.getByText(/Demo saved locally/i)).toBeInTheDocument();
+      expect(screen.getByText(/Your information has been received/i)).toBeInTheDocument();
     });
   });
 });

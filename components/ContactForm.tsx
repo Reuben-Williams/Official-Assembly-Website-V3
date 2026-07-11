@@ -2,7 +2,7 @@
 
 import { FormEvent, useState } from "react";
 
-import { submitDemoForm } from "@/lib/supabase/forms";
+import { submitForm } from "@/lib/forms";
 
 export function ContactForm() {
   const [message, setMessage] = useState("");
@@ -14,7 +14,7 @@ export function ContactForm() {
     setSubmitting(true);
 
     const formData = new FormData(form);
-    const result = await submitDemoForm("constituent_messages", {
+    const result = await submitForm("constituent_messages", {
       name: String(formData.get("name") || ""),
       email: String(formData.get("email") || ""),
       topic: String(formData.get("topic") || ""),

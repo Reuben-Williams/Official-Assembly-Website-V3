@@ -1,7 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 
 import { assetPath } from "@/lib/assets";
-import { getSupabaseStatus } from "@/lib/supabase/config";
 import { siteRoutes } from "@/lib/site";
 
 describe("site routing", () => {
@@ -20,7 +19,7 @@ describe("site routing", () => {
   });
 });
 
-describe("GitHub Pages asset paths", () => {
+describe("project page asset paths", () => {
   it("prefixes root-relative assets when a base path is configured", () => {
     vi.stubEnv("NEXT_PUBLIC_BASE_PATH", "/Official-Assembly-Website-V3");
 
@@ -37,20 +36,6 @@ describe("GitHub Pages asset paths", () => {
     expect(assetPath("/Official-Assembly-Website-V3/images/photo.jpg")).toBe(
       "/Official-Assembly-Website-V3/images/photo.jpg",
     );
-
-    vi.unstubAllEnvs();
-  });
-});
-
-describe("Supabase readiness", () => {
-  it("stays disabled until public Supabase env vars are provided", () => {
-    vi.stubEnv("NEXT_PUBLIC_SUPABASE_URL", "");
-    vi.stubEnv("NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY", "");
-
-    expect(getSupabaseStatus()).toEqual({
-      configured: false,
-      reason: "Missing NEXT_PUBLIC_SUPABASE_URL or NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
-    });
 
     vi.unstubAllEnvs();
   });

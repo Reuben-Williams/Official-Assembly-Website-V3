@@ -12,7 +12,7 @@ export default function SocialPage() {
       <PageHero
         label="Social Media Hub"
         title="A curated stream for public updates."
-        text="Static social cards keep the GitHub Pages demo complete. Later, this page can pull curated posts or embeds once the production platform is chosen."
+        text="Curated social cards keep public updates, events, and office announcements easy to find."
       />
       <section className="section">
         <div className="container grid-3">
